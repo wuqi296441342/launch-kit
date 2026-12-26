@@ -1,0 +1,16 @@
+﻿#,目录,类别,提交入口,备注
+1,Product Hunt,社区首发,https://www.producthunt.com/posts/new,最主流的新品首发社区，建议配一张 1270x760 封面
+2,BetaList,早期产品,https://betalist.com/submit,面向早期 SaaS 的目录，需说明当前阶段
+3,SaaSHub,软件目录,https://www.saashub.com/submit,偏软件对比与替代页，适合填清晰分类
+4,AlternativeTo,替代品目录,https://alternativeto.net/submit/,提交后由编辑审核，适合对标已有工具
+5,Startup Stash,创业工具,https://startupstash.com/submit-a-tool/,按分类收录 SaaS 工具
+6,Launching Next,新品目录,https://www.launchingnext.com/submit,新上线产品目录，审核较慢
+7,BetaPage,Beta 产品,https://betapage.co/submit,面向测试期产品
+8,MicroLaunch,独立产品,https://microlaunch.net/submit,独立开发者社区，审核快
+9,Launching Today,每日上新,https://launchingtoday.com/submit,按日发布的新品站
+10,Peerlist,开发者社区,https://peerlist.io/launch,开发者作品发布，附带截图更佳
+11,Indie Hackers,独立开发,https://www.indiehackers.com/products,产品页 + 社区发帖双入口
+12,Hacker News,技术社区,https://news.ycombinator.com/submit,Show HN 格式，标题写清做了什么
+13,Dev.to,技术博客,https://dev.to/new,写构建过程 + 产品链接，不要硬广
+14,Hashnode,技术博客,https://hashnode.com/new,同 Dev.to，适合讲技术选型
+15,Product Hunt Ship,更新动态,https://www.producthunt.com/ships,适合已上线后发版本更新
